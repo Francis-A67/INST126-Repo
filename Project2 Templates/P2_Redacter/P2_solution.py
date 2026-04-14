@@ -8,5 +8,18 @@ IMPORTANT: Do not change the function name — the tests rely on this exact name
 """
 
 def sensitive_word_redacter(words, sensitive_words):
-    # write your code here
-    return None, None  # TODO: replace with your solution
+    sensitive_set = set(sensitive_words)
+    redacted_words = []
+    output_msg = ""
+    count = 0
+
+    for word in words:
+        if word in sensitive_set:
+            redacted_words.append("REDACTED")
+            count += 1
+        else:
+            redacted_words.append(word)
+
+    output_msg = f"Redacted {count} instances of sensitive words"
+
+    return redacted_words, output_msg
