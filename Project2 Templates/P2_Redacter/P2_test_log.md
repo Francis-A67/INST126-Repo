@@ -1,19 +1,18 @@
 # Test Results - Problem 2: Sensitive word redacter
-Run at: 2026-03-01 20:54:31
+Run at: 2026-04-13 21:20:01
 ========================================
 
 ## Problem 2: sensitive_word_redacter
 ----------------------------------------
-ERROR: sensitive_word_redacter(['she', 'sells', 'sea-shells', 'on', 'the', 'sea-shore', 'she', 'sells'], ['she', 'sea-shells']) - Expected list ['REDACTED', 'sells', 'REDACTED', 'on', 'the', 'sea-shore', 'REDACTED', 'sells'], got None
-ERROR: sensitive_word_redacter(['hello', 'world', 'this', 'is', 'a', 'test'], ['foo', 'bar']) - Expected list ['hello', 'world', 'this', 'is', 'a', 'test'], got None
-ERROR: sensitive_word_redacter(['she', 'sells', 'sea-shells'], ['she', 'sells', 'sea-shells']) - Expected list ['REDACTED', 'REDACTED', 'REDACTED'], got None
-ERROR: sensitive_word_redacter(['she', 'sells', 'seashells', 'seashells'], ['seashells', 'sells']) - Expected list ['she', 'REDACTED', 'REDACTED', 'REDACTED'], got None
+SUCCESS: sensitive_word_redacter(['she', 'sells', 'sea-shells', 'on', 'the', 'sea-shore', 'she', 'sells'], ['she', 'sea-shells']) returned correct list and message
+SUCCESS: sensitive_word_redacter(['hello', 'world', 'this', 'is', 'a', 'test'], ['foo', 'bar']) returned correct list and message
+SUCCESS: sensitive_word_redacter(['she', 'sells', 'sea-shells'], ['she', 'sells', 'sea-shells']) returned correct list and message
+SUCCESS: sensitive_word_redacter(['she', 'sells', 'seashells', 'seashells'], ['seashells', 'sells']) returned correct list and message
 
-0 passed, 4 failed.
-(If you see 'got None', the function may not be returning a value yet.)
+Congrats! All 4 test cases passed!
 
 ========================================
 ## SUMMARY
-Total: 0 passed, 4 failed (out of 4 tests)
+Total: 4 passed, 0 failed (out of 4 tests)
 
-4 test(s) need attention. Review the errors above and update your P2_solution.py file.
+Excellent work! All tests passed!
